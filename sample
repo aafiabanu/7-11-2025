@@ -1,4 +1,8 @@
 First Line
 Second Line
 Third Line
+<<<<<<< HEAD
 Fifth Line
+=======
+Fourth Line
+>>>>>>> dev1
